@@ -7,7 +7,7 @@ On server start, each resource reads its entry from `versions.json` and reports 
 ```json
 {
   "nyx_laptop": {
-    "version": "2.6.0",
+    "version": "1.0.0",
     "date": "2026-12-12",
     "notes": "Short description of the update",
     "url": "Link to the resource on the CFX Portal (optional)"
