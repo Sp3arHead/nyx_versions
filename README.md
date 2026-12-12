@@ -1,23 +1,23 @@
-# Nyx Development – Versionen
+# Nyx Development – versions
 
-Öffentliche Versionsliste der Ressourcen von Nyx Development. Die Ressourcen selbst werden über das CFX Portal verteilt und liegen nicht in diesem Repository.
+Public version list for the Nyx Development resources. The resources themselves are distributed through the CFX Portal and are not part of this repository.
 
-Beim Serverstart liest jede Ressource ihren Eintrag aus `versions.json` und meldet in der Serverkonsole, ob ein Update verfügbar ist.
+On server start, each resource reads its entry from `versions.json` and reports in the server console whether an update is available.
 
 ```json
 {
   "nyx_laptop": {
     "version": "2.6.0",
     "date": "2026-12-12",
-    "notes": "Kurze Beschreibung des Updates",
-    "url": "Link zur Ressource im CFX Portal (optional)"
+    "notes": "Short description of the update",
+    "url": "Link to the resource on the CFX Portal (optional)"
   }
 }
 ```
 
-## Neue Version veröffentlichen
-1. In der Ressource `version` in `fxmanifest.lua` erhöhen und den CHANGELOG ergänzen.
-2. Ressource im CFX Portal hochladen.
-3. Hier `version`, `date`, `notes` (und ggf. `url`) des Eintrags anpassen und committen.
+## Publishing a new version
+1. In the resource, raise `version` in `fxmanifest.lua` and update the CHANGELOG.
+2. Upload the resource to the CFX Portal.
+3. Here, update `version`, `date`, `notes` (and `url` if needed) of the entry and commit.
 
-Server mit älterer Version zeigen danach beim Start (und alle 6 Stunden) einen Hinweis in der Konsole und im Laptop unter Einstellungen > Allgemein.
+Servers running an older version then show a notice on start (and every 6 hours) in the console and in the laptop under Settings > General.

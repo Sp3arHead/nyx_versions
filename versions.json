@@ -2,7 +2,7 @@
   "nyx_laptop": {
     "version": "2.6.0",
     "date": "2026-12-12",
-    "notes": "NyxOS neu gestaltet, MDT ohne Seitenleiste, Sicherheitskorrekturen",
+    "notes": "NyxOS redesign, MDT without sidebar, security fixes",
     "url": ""
   }
 }
